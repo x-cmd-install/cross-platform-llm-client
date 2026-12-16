@@ -37,22 +37,22 @@ Total: **915,646** lines of code across **1944** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,952 · **Forks**: 562 · **Open issues**: 68 · **Contributors**: 3
+- **Stars**: 2,955 · **Forks**: 564 · **Open issues**: 69 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 5 · **Merged PRs**: 10 · **Open PRs**: 12 · **Closed issues**: 27 · **Open issues**: 41 · **Commits**: 103
+- **Releases**: 5 · **Merged PRs**: 10 · **Open PRs**: 12 · **Closed issues**: 27 · **Open issues**: 42 · **Commits**: 103
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 2 | 0 | 9 | 0 |
-| last60d | 2026-10-16 | 1 | 1 | 11 | 1 | 31 | 3 |
-| 90d | 2026-09-16 | 3 | 2 | 11 | 1 | 32 | 29 |
-| last180d | 2026-06-18 | 4 | 3 | 12 | 12 | 35 | 30 |
-| 360d | 2025-12-20 | 5 | 10 | 12 | 27 | 41 | 92 |
-| last720d | 2024-12-25 | 5 | 10 | 12 | 27 | 41 | 103 |
+| 30d | 2026-11-16 | 0 | 0 | 2 | 0 | 10 | 0 |
+| last60d | 2026-10-17 | 1 | 1 | 11 | 1 | 32 | 3 |
+| 90d | 2026-09-17 | 3 | 2 | 11 | 1 | 33 | 29 |
+| last180d | 2026-06-19 | 4 | 3 | 12 | 12 | 36 | 30 |
+| 360d | 2025-12-21 | 5 | 10 | 12 | 27 | 42 | 92 |
+| last720d | 2024-12-26 | 5 | 10 | 12 | 27 | 42 | 103 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for cross-platform-llm-client lives in the [x-cmd/install](http
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T18:09:18Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T10:56:14Z._
